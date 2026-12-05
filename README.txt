@@ -1,5 +1,5 @@
 APLIKASI JADWAL DAN TAGIHAN PASIEN KLINIK
-Tugas Besar Pemrograman Dasar (26TI131) - D3 Teknik Informatika, Politeknik Negeri Indramayu
+Tugas Besar Pemrograman Dasar 1B D3 Teknik Informatika, Politeknik Negeri Indramayu
 
 Cara menjalankan:
 1. Pastikan Python 3.10 atau lebih baru terpasang (python --version).
