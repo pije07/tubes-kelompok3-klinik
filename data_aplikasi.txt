@@ -1,0 +1,4 @@
+RM001|Budi Santoso|Demam dan batuk|Umum|2026-11-17|75000|Lunas
+RM002|Siti Aminah|Sakit gigi|Gigi|2026-11-17|150000|Belum
+RM003|Andi Pratama|Imunisasi|Anak|2026-11-18|100000|Lunas
+RM004|Dewi Lestari|Sakit kepala|Umum|2026-11-18|50000|Belum
